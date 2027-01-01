@@ -29,17 +29,6 @@ vector<vector<int> > permute(vector<int>& nums){
     return res; 
 } 
 
-double logsumexpEstimate(vector<double> &values, double eps){
-    double n = values.size();
-    double mn = 1e9;
-    for(int i = 0; i < n; i++){
-        mn = min(values[i], mn);
-    }
-    int max_diff = 10000*log(n)/eps;
-    double diff = (rand()%max_diff)/10000.0;
-    return mn - diff;
-}
-
 double logSumExp(vector<double> &values, double eps){
     double n = values.size();
     double val = 0;
